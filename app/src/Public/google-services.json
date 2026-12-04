@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "831666927838",
+    "project_id": "exter-pub",
+    "storage_bucket": "exter-pub.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:831666927838:android:0caef8bede0d151c3c2a4f",
+        "android_client_info": {
+          "package_name": "com.tokdoi.exter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKlji2qvw9Za3kRHO41ODF3ys7Ca8A54w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

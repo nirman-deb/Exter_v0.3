@@ -1,0 +1,17 @@
+*.iml
+.gradle
+.kotlin
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+app/build/
+
+# Keep all Firebase configs & signing keys out of public GitHub
+**/google-services.json
+*.jks
+*.keystore
+keystore.properties
